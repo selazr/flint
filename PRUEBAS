@@ -1,0 +1,3 @@
+cd backend
+source .venv/bin/activate     # si no lo tienes ya activo
+uvicorn app.main:app --reload

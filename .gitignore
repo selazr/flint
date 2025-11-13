@@ -1,0 +1,82 @@
+###############################
+#   PYTHON / FASTAPI BACKEND
+###############################
+
+# Entorno virtual
+backend/.venv/
+venv/
+.env
+*.env
+
+# Archivos de caché y compilados
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Base de datos local (SQLite)
+backend/*.db
+
+# Configuraciones sensibles
+backend/.env
+backend/*secret*
+backend/*.sqlite3
+
+# Directorios generados
+backend/.pytest_cache/
+backend/.mypy_cache/
+
+
+###############################
+#   NODE / NEXT.JS FRONTEND
+###############################
+
+# Node modules
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Archivos de logs
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+
+# Configuraciones locales
+frontend/.env*
+.env.local
+.env.development.local
+.env.production.local
+.env.test.local
+
+
+###############################
+#   SISTEMA / IDE / EDITOR
+###############################
+
+# VS Code
+.vscode/
+.history/
+*.code-workspace
+
+# Linux / macOS / Windows
+.DS_Store
+Thumbs.db
+
+# Archivos temporales
+*.tmp
+*.log
+*.swp
+*.swo
+*~
+
+# Archivos de copias de seguridad
+*.bak
+*.orig
+
+
+###############################
+#   DOCKER (si lo usas luego)
+###############################
+docker-compose.override.yml
+*.pid
